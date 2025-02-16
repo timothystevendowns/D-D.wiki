@@ -1,3 +1,7 @@
-Welcome to the D-D wiki!
+Welcome to Timothy's D&D wiki.
 
-the characters name is mimin
+Characters
+Locations
+Timeline
+Campaigns
+Items
